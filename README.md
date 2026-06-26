@@ -1,3 +1,6 @@
+## This project is still in progress.
+---
+
 ## GeoFleet-AI
 
 Sample logistics optimization starter.
